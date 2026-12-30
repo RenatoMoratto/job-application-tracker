@@ -1,0 +1,44 @@
+.sm{display:none}
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#14161b);--pane:light-dark(#f5f5f6,#191c22);--paper:light-dark(#fff,#20242c);
+--ink:light-dark(#17191f,#eceef3);--mut:light-dark(#5d626e,#a3a9b6);--line:light-dark(#e2e3e7,#2d323c);--ctl:light-dark(#8b909c,#6b7280);
+--blue:light-dark(#1f45b0,#9db4ff);--btn:light-dark(#1f45b0,#3a5fd0);--sel:light-dark(#e8edfb,#232c47);
+--red:light-dark(#b8291f,#ff9a8f);--redbg:light-dark(#fdeeec,#33201f);--ok:light-dark(#1b6e4a,#7fd3a9);--okbg:light-dark(#e6f4ec,#1b3028);
+--amb:light-dark(#854d00,#f2c572);--ambbg:light-dark(#fff4dc,#30281a);
+--sh:0 1px 2px light-dark(rgb(23 25 31/.05),transparent);
+--ui:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+html{scroll-padding:120px 0 150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--ui);overflow-x:clip}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+h1{font-size:22px;font-weight:600;line-height:1.2;letter-spacing:-.01em}
+h2{font-size:28px;font-weight:600;line-height:1.15;letter-spacing:-.015em;text-wrap:balance;outline:0}
+h3{font-size:16px;font-weight:600;line-height:1.35}
+a{color:var(--blue)}
+svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+code{overflow-wrap:anywhere}
+.mut{color:var(--mut)}.fine{font-size:14px;color:var(--mut)}
+
+button,select,input,textarea,.btn{font:inherit;color:inherit}
+button,.btn{min-height:44px;padding:0 16px;border:1px solid var(--ctl);border-radius:8px;background:transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:500;text-decoration:none;white-space:nowrap}
+button:hover,.btn:hover{border-color:var(--ink)}
+button,.btn,.row,summary,input,select,textarea{transition:background-color .12s,border-color .12s,color .12s}
+button:active:not(:disabled),.btn:active{filter:brightness(.94)}
+.ton{background:var(--sel);border-color:transparent;color:var(--blue)}.ton:hover{border-color:var(--blue)}
+select{appearance:none;background:no-repeat right 10px center/16px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%237a8090' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E")!important;padding-right:32px!important;cursor:pointer}
+input::placeholder,textarea::placeholder{color:var(--mut);opacity:1}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pula{position:fixed;left:12px;top:-60px;z-index:10;background:var(--btn);color:#fff;border-radius:8px;padding:12px 16px;font-weight:500}.pula:focus{top:12px}
+.pri{background:var(--btn);border-color:var(--btn);color:#fff}
+.pri:hover{border-color:var(--btn);filter:brightness(1.12)}
+.quiet{border-color:transparent;color:var(--mut);padding:0 12px}
+.quiet:hover{border-color:transparent;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.link{min-height:44px;border:0;padding:0;color:var(--blue)}
+.link:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+/* A raiz do React não entra no layout: .app e .toast continuam filhos diretos do body, como antes. */
+#root{display:contents}
+button:disabled{opacity:.45;cursor:not-allowed}

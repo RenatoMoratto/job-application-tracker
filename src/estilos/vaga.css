@@ -1,0 +1,48 @@
+.det{background:var(--pane);display:none;flex-direction:column}
+.in{width:100%;max-width:760px;margin:0 auto;padding:20px 20px 32px;display:grid;gap:24px;align-content:start;flex:1}
+.step{display:flex;align-items:center;justify-content:space-between;min-height:44px;font-size:14px;color:var(--mut)}
+.step div{display:flex;align-items:center;gap:4px;margin-left:auto}
+.step button{border-color:transparent;padding:0;min-width:44px}
+.step button:disabled{opacity:.35;cursor:default}
+.step .back{padding:0 12px 0 0;color:var(--blue)}
+.head{display:grid;gap:8px;margin-top:-12px}
+.head .co{color:var(--mut)}
+.head .co b{font-weight:500;color:var(--ink)}
+.head .link{justify-self:start}
+.go .btn{min-height:40px;font-size:15px;background:var(--paper);border-color:var(--line);padding:0 14px}.go .btn:hover{border-color:var(--ctl)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:14px 20px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px;box-shadow:var(--sh)}
+.med{position:relative;height:6px;border-radius:9px;background:var(--line);margin-top:8px;max-width:130px}.med i{position:absolute;inset:0 auto 0 0;border-radius:9px;background:var(--blue)}.med.lo i{background:var(--ctl)}.med u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.txt p,.two p{max-width:70ch}
+.facts dt{font-size:14px;color:var(--mut)}
+.facts dd{font-weight:500;overflow-wrap:break-word}
+.two{display:grid;gap:24px}
+.two ul{padding-left:18px;display:grid;gap:4px}
+.two h3,.txt h3{margin-bottom:6px}
+.task{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:grid;gap:12px;box-shadow:var(--sh)}
+.task textarea{width:100%;min-height:88px;font-size:16px;padding:10px 12px;border:1px solid var(--ctl);border-radius:8px;background:var(--bg);resize:vertical}
+.task label{font-weight:500;margin-bottom:-6px}
+.who a{font-weight:600}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.go:empty{display:none}
+.msg{display:grid;gap:6px}
+.msg textarea{min-height:0;resize:none;field-sizing:content;overflow:hidden;white-space:pre-wrap}
+.msg .fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px}
+.msg .over{color:var(--red);font-weight:500}
+.msg .link{font-size:14px;min-height:0}
+.quote{white-space:pre-wrap;overflow-wrap:break-word}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.note{background:var(--ambbg);border-radius:10px;padding:14px 16px;font-size:15px}
+.note b{font-weight:600;color:var(--amb)}.note b svg{vertical-align:-2px;margin-right:6px}
+.note.calm{background:transparent;border:1px solid var(--line)}.note.calm b{color:var(--ink)}
+
+.letter{display:grid;gap:8px}
+.lh{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.sheet::before{content:"";display:block;height:6px;background:repeating-linear-gradient(115deg,#c9392e 0 16px,transparent 16px 26px,#2a52c4 26px 42px,transparent 42px 52px)}
+.sheet textarea,.sheet div{display:block;width:100%;font:400 18px/1.6 Newsreader,Georgia,serif;padding:22px clamp(18px,4vw,34px) 28px;border:0;background:transparent;resize:none;white-space:pre-wrap;overflow-wrap:break-word;field-sizing:content;overflow:hidden}
+.sheet:focus-within{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+.sheet textarea:focus{outline:0}
+details.old summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;font-weight:500;color:var(--mut);list-style:none}details.old summary:hover{color:var(--ink)}
+details.old summary::-webkit-details-marker{display:none}details.old summary::before{content:"";width:7px;height:7px;margin:0 2px;border:solid currentColor;border-width:0 1.75px 1.75px 0;transform:rotate(-45deg);flex:none}details.old[open] summary::before{transform:rotate(45deg)}
+
+.bar{position:sticky;bottom:0;background:var(--paper);border-top:1px solid var(--line);z-index:2}
+.bar>div{max-width:760px;margin:0 auto;padding:12px 20px 14px;display:grid;gap:8px}

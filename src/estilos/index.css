@@ -1,0 +1,10 @@
+/* A ordem importa: responsivo.css sobrescreve os anteriores. */
+@import './base.css';
+@import './topo.css';
+@import './lista.css';
+@import './vaga.css';
+@import './conexoes.css';
+@import './curriculo.css';
+@import './ajustes.css';
+@import './aviso.css';
+@import './responsivo.css';
